@@ -89,12 +89,14 @@ handlerCheckData.cantCreateThread=Không thể ghi nhóm có id '%1' vào databa
 handlerCheckData.cantCreateUser=Không thể ghi người dùng có id '%1' vào database!
 
 # bot/handler/handlerEvents.js
+handlerEvents.onlyPrefix=ℹ️ | Đây là prefix của bot, gõ %1help để xem tất cả lệnh hiện có
 handlerEvents.userBanned=Bạn đã bị Admin cấm sử dụng bot\n» Lý do: %1\n» Thời gian: %2\n» User ID: %3
 handlerEvents.threadBanned=Nhóm này đã bị Admin cấm sử dụng bot\n» Lý do: %1\n» Thời gian: %2\n» Thread ID: %3
 handlerEvents.onlyAdminBox=Hiện tại nhóm này đã được bật chế độ chỉ quản trị viên nhóm mới có thể sử dụng bot
 handlerEvents.onlyAdminBot=❌ | Hiện tại đã bật chế độ chỉ admin bot mới có thể sử dụng bot
 handlerEvents.commandNotFound=Lệnh "%1" không tồn tại, gõ %2help để xem tất cả lệnh hiện có
 handlerEvents.commandNotFound2=Lệnh bạn sử dụng không tồn tại, gõ %1help để xem tất cả lệnh hiện có
+handlerEvents.commandNotFoundWithSuggestion=🤔 | Có phải bạn muốn dùng lệnh "%3"? Lệnh "%1" không tồn tại
 handlerEvents.commandSyntaxError=Lệnh bạn đang sử dụng sai cú pháp, vui lòng gõ %1help %2 để xem chi tiết cách sử dụng lệnh này
 handlerEvents.onlyAdmin=❌ | Chỉ quản trị viên của nhóm chat mới có thể dùng lệnh "%1"
 handlerEvents.onlyAdminToUseOnReply=❌ | Chỉ quản trị viên của nhóm chat mới có thể dùng chức năng reply của lệnh "%1"
@@ -102,6 +104,9 @@ handlerEvents.onlyAdminToUseOnReaction=❌ | Chỉ quản trị viên của nhó
 handlerEvents.onlyAdminBot2=❌ | Chỉ admin bot mới có thể dùng lệnh "%1"
 handlerEvents.onlyAdminBot2ToUseOnReply=❌ | Chỉ admin bot mới có thể dùng chức năng reply của lệnh "%1"
 handlerEvents.onlyAdminBot2ToUseOnReaction=❌ | Chỉ admin bot mới có thể dùng chức năng reaction của lệnh "%1"
+handlerEvents.onlyPremium=💎 | Chỉ thành viên Premium mới có thể dùng lệnh "%1", liên hệ admin để nâng cấp
+handlerEvents.onlyDeveloper=👑 | Chỉ developer mới có thể dùng lệnh "%1"
+handlerEvents.onlyAdminPrefix=❌ | Prefix admin chỉ dành cho admin bot, vui lòng dùng prefix thường
 handlerEvents.waitingForCommand=⏱ Bạn đang trong thời gian chờ sử dụng lệnh này, vui lòng quay lại sau %1s
 handlerEvents.errorOccurred=❌ [ %1 ]\nĐã xảy ra lỗi tại command "%2"\n\n%3
 handlerEvents.errorOccurred2=❌ [ %1 ]\nĐã xảy ra lỗi tại command onChat ở lệnh "%2"\n\n%3
