@@ -12,17 +12,17 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D001A,45:7000FF,100:00D9FF&height=300&section=header&text=GOAT-BOT-UPDATED&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=⚡%20Rebuilt.%20Refined.%20Reloaded.%20⚡&descSize=22&descAlignY=64&descColor=FFD700" width="100%" alt="GOAT-BOT-UPDATED"/>
 
-<a href="https://github.com/maybe-nx/GOAT-BOT-UPDATED"><img src="https://img.shields.io/github/stars/maybe-nx/GOAT-BOT-UPDATED?style=for-the-badge&logo=github&label=STARS&color=7000FF&labelColor=0D001A" alt="Stars"/></a>
-<a href="https://github.com/maybe-nx/GOAT-BOT-UPDATED/network/members"><img src="https://img.shields.io/github/forks/maybe-nx/GOAT-BOT-UPDATED?style=for-the-badge&logo=github&label=FORKS&color=00D9FF&labelColor=0D001A" alt="Forks"/></a>
-<a href="https://github.com/maybe-nx/GOAT-BOT-UPDATED"><img src="https://img.shields.io/github/watchers/maybe-nx/GOAT-BOT-UPDATED?style=for-the-badge&logo=github&label=WATCHERS&color=9D4EDD&labelColor=0D001A" alt="Watchers"/></a>
-<a href="https://github.com/maybe-nx/GOAT-BOT-UPDATED"><img src="https://img.shields.io/github/last-commit/maybe-nx/GOAT-BOT-UPDATED?style=for-the-badge&logo=github&label=LAST%20UPDATE&color=FFD700&labelColor=0D001A" alt="Last Commit"/></a>
+<a href="https://github.com/maybe-nx-back/GOAT-BOT-UPDATED"><img src="https://img.shields.io/github/stars/maybe-nx-back/GOAT-BOT-UPDATED?style=for-the-badge&logo=github&label=STARS&color=7000FF&labelColor=0D001A" alt="Stars"/></a>
+<a href="https://github.com/maybe-nx-back/GOAT-BOT-UPDATED/network/members"><img src="https://img.shields.io/github/forks/maybe-nx-back/GOAT-BOT-UPDATED?style=for-the-badge&logo=github&label=FORKS&color=00D9FF&labelColor=0D001A" alt="Forks"/></a>
+<a href="https://github.com/maybe-nx-back/GOAT-BOT-UPDATED"><img src="https://img.shields.io/github/watchers/maybe-nx-back/GOAT-BOT-UPDATED?style=for-the-badge&logo=github&label=WATCHERS&color=9D4EDD&labelColor=0D001A" alt="Watchers"/></a>
+<a href="https://github.com/maybe-nx-back/GOAT-BOT-UPDATED"><img src="https://img.shields.io/github/last-commit/maybe-nx-back/GOAT-BOT-UPDATED?style=for-the-badge&logo=github&label=LAST%20UPDATE&color=FFD700&labelColor=0D001A" alt="Last Commit"/></a>
 
 <br/>
 
 <img src="https://img.shields.io/badge/NODE.JS-22.x-339933?style=flat-square&logo=nodedotjs&logoColor=white&labelColor=0D001A" alt="Node 22.x"/>
 <img src="https://img.shields.io/badge/BOT-v2.0-7000FF?style=flat-square&labelColor=0D001A" alt="Version 2.0"/>
 <img src="https://img.shields.io/badge/FCA--NX-v7.7.0-00D9FF?style=flat-square&logo=npm&logoColor=white&labelColor=0D001A" alt="fca-nx 7.7.0"/>
-<a href="https://github.com/maybe-nx/GOAT-BOT-UPDATED/blob/main/LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-FFD700?style=flat-square&logo=opensourceinitiative&logoColor=white&labelColor=0D001A" alt="MIT License"/></a>
+<a href="https://github.com/maybe-nx-back/GOAT-BOT-UPDATED/blob/main/LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-FFD700?style=flat-square&logo=opensourceinitiative&logoColor=white&labelColor=0D001A" alt="MIT License"/></a>
 
 <br/><br/>
 
@@ -289,7 +289,7 @@ Commands can also export `onReply`, `onChat`, `onReaction` and `onEvent` handler
 ## 📥 Installation
 
 ```bash
-git clone https://github.com/maybe-nx/GOAT-BOT-UPDATED.git
+git clone https://github.com/maybe-nx-back/GOAT-BOT-UPDATED.git
 cd GOAT-BOT-UPDATED
 npm install
 ```
@@ -346,16 +346,16 @@ docker run -d --name goat-bot goat-bot-updated
 
 ## 📊 GitHub Statistics
 
-<img src="https://github-readme-stats.vercel.app/api?username=maybe-nx&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=9D4EDD&icon_color=00D9FF&text_color=FFFFFF" width="49%" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maybe-nx&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=9D4EDD&text_color=FFFFFF" width="49%" alt="Top languages"/>
+<img src="https://github-readme-stats.vercel.app/api?username=maybe-nx-back&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=9D4EDD&icon_color=00D9FF&text_color=FFFFFF" width="49%" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maybe-nx-back&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=9D4EDD&text_color=FFFFFF" width="49%" alt="Top languages"/>
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=maybe-nx&theme=tokyonight&hide_border=true&background=00000000&ring=7000FF&fire=FFD700&currStreakLabel=00D9FF" width="70%" alt="Streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=maybe-nx-back&theme=tokyonight&hide_border=true&background=00000000&ring=7000FF&fire=FFD700&currStreakLabel=00D9FF" width="70%" alt="Streak"/>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=maybe-nx&label=GOAT-BOT+VISITORS&color=7000FF&style=for-the-badge&abbreviated=true" alt="Visitors"/>
+<img src="https://komarev.com/ghpvc/?username=maybe-nx-back&label=GOAT-BOT+VISITORS&color=7000FF&style=for-the-badge&abbreviated=true" alt="Visitors"/>
 
 </div>
 
@@ -417,7 +417,7 @@ Based on [Goat-Bot-V2](https://github.com/ntkhang03/Goat-Bot-V2) by **NTKhang**.
 
 **Developer • Builder • Creator**
 
-<a href="https://github.com/maybe-nx/GOAT-BOT-UPDATED"><img src="https://img.shields.io/badge/GOAT--BOT--UPDATED-7000FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0D001A" alt="GOAT-BOT-UPDATED"/></a>
+<a href="https://github.com/maybe-nx-back/GOAT-BOT-UPDATED"><img src="https://img.shields.io/badge/GOAT--BOT--UPDATED-7000FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0D001A" alt="GOAT-BOT-UPDATED"/></a>
 
 <br/><br/>
 

@@ -62,13 +62,13 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/maybe-nx/GOAT-BOT-UPDATED.git"
+    "url": "git+https://github.com/maybe-nx-back/GOAT-BOT-UPDATED.git"
   },
   "keywords": [],
   "bugs": {
-    "url": "https://github.com/maybe-nx/GOAT-BOT-UPDATED/issues"
+    "url": "https://github.com/maybe-nx-back/GOAT-BOT-UPDATED/issues"
   },
-  "homepage": "https://github.com/maybe-nx/GOAT-BOT-UPDATED#readme",
+  "homepage": "https://github.com/maybe-nx-back/GOAT-BOT-UPDATED#readme",
   "devDependencies": {
     "@types/bun": "latest",
     "eslint": "^8.2.0",
