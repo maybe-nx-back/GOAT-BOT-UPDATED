@@ -76,13 +76,13 @@ GOAT-BOT-UPDATED is a modular Facebook Messenger bot built for performance, flex
 
 <br/><br/>
 
-**Powered by [fca-nx](https://www.npmjs.com/package/fca-nx) `v7.7.0`**
+**Powered by [fca-nx](https://www.npmjs.com/package/fca-nx) `v7.8.0`**
 
 The Facebook Chat API layer that drives every message, reaction and event the bot handles.
 
 <img src="https://img.shields.io/badge/ENGINE-fca--nx-7000FF?style=for-the-badge&logo=npm&logoColor=white&labelColor=0D001A" alt="Engine fca-nx"/>
-<img src="https://img.shields.io/badge/VERSION-%5E7.7.0-00D9FF?style=for-the-badge&logo=semanticrelease&logoColor=white&labelColor=0D001A" alt="fca-nx version 7.7.0"/>
-<img src="https://img.shields.io/badge/E2EE-SUPPORTED-7000FF?style=for-the-badge&logo=npm&logoColor=white&labelColor=0D001A" alt="E2EE"/>
+<img src="https://img.shields.io/badge/VERSION-%5E7.7.0-00D9FF?style=for-the-badge&logo=semanticrelease&logoColor=white&labelColor=0D001A" alt="fca-nx version 7.8.0"/>
+<img src="https://img.shields.io/badge/TEXT EFFECS SUPPORTED-7000FF?style=for-the-badge&logo=npm&logoColor=white&labelColor=0D001A" alt="E2EE"/>
 <img src="https://img.shields.io/badge/LISTENER-MQTT%20REAL--TIME-9D4EDD?style=for-the-badge&logo=mqtt&logoColor=white&labelColor=0D001A" alt="MQTT"/>
 
 <br/><br/>
